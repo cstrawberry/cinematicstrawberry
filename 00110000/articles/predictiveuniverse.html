@@ -11,7 +11,529 @@
     <link rel="preload" href="../../fonts/Aboreto-Regular.ttf" as="font" type="font/ttf" crossorigin>
     <link rel="preload" href="../../fonts/Merriweather-Italic.ttf" as="font" type="font/ttf" crossorigin>
     <style id="critical-article-css">
-        @font-face{font-family:'Aboreto';src:url('../../fonts/Aboreto-Regular.ttf') format('truetype');font-display:swap}@font-face{font-family:'Merriweather';src:url('../../fonts/Merriweather-Italic.ttf') format('truetype');font-style:italic;font-display:swap}*,*::before,*::after{box-sizing:border-box}html{background-color:#fafafa;-webkit-text-size-adjust:100%}body,h1,h2,h3,p,a,img{margin:0;padding:0}body{font-family:'Times New Roman',serif;line-height:1.6;max-width:800px;width:min(800px,calc(100% - 32px));margin:clamp(24px,4vw,40px) auto;padding:0;background-color:#fafafa;overflow-x:hidden}h1,h2,h3{color:#333;margin-bottom:20px;text-shadow:1px 1px 2px rgba(0,0,0,0.1)}h1{font-size:clamp(28px,4vw,36px);line-height:1.2}h2{font-size:clamp(22px,3vw,28px)}h3{font-size:clamp(19px,2.4vw,23px)}p{font-size:clamp(18px,2vw,21px);color:#505050;margin-bottom:20px}article{overflow-wrap:break-word}article li{font-size:clamp(17px,1.9vw,20px);line-height:1.6}article>:not(h1):not(hr):not(.circle-container){content-visibility:auto;contain-intrinsic-size:auto 120px}article>:nth-child(-n+8){content-visibility:visible;contain-intrinsic-size:auto 0px}a{color:#1a0dab;text-decoration:none}article p a,article li a{color:#0645ad;text-decoration:underline !important;text-decoration-thickness:1px;text-underline-offset:3px}a,a:focus,a:active{-webkit-tap-highlight-color:rgba(0,0,0,0);outline:none}.header{display:flex;justify-content:space-between;align-items:center;gap:18px 28px;flex-wrap:wrap;margin-bottom:40px}.logo-container{display:flex;align-items:center;margin-left:0;min-width:0;transform:translateY(-2px)}.logo-text{font-family:'Aboreto',serif;font-size:clamp(22px,2.2vw,28px);line-height:1.2;color:#000;margin:0 10px 0 0;text-shadow:none}.logo-image{height:26px;width:26px;box-shadow:none;margin:0;transform:translateY(-2px)}.logo-container a,.logo-container a:link,.logo-container a:visited,.logo-container a:hover,.logo-container a:focus,.logo-container a:active{display:inline-flex;align-items:center;min-width:28px;min-height:28px;color:inherit;text-decoration:none;outline:none;background-color:transparent;-webkit-tap-highlight-color:transparent}nav ul{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 0;padding-left:0;margin-top:15px;margin-left:0;margin-right:0}nav ul li{margin-left:0;position:relative}nav ul li:not(:last-child)::after{content:"|";margin:0 25px}nav ul li a{font-family:'Merriweather',serif;font-style:italic;text-decoration:none;color:red;position:relative;outline:none;background-color:transparent;-webkit-tap-highlight-color:transparent}nav ul li a:link,nav ul li a:visited,nav ul li a:hover,nav ul li a:focus,nav ul li a:active{color:red;outline:none;background-color:transparent;-webkit-tap-highlight-color:transparent}nav ul li a::after{content:'';position:absolute;width:100%;height:2px;bottom:-2px;left:0;background-color:black;visibility:hidden;transform:scaleX(0);transition:all 0.3s ease-in-out}nav ul li a:hover::after{visibility:visible;transform:scaleX(1)}nav ul li a.active::after{visibility:visible;transform:scaleX(1)}nav ul li:first-child a{color:black}nav ul li:first-child a:visited,nav ul li:first-child a:hover,nav ul li:first-child a:focus,nav ul li:first-child a:active{color:black}nav ul li:last-child a{color:black}nav ul li:last-child a:visited,nav ul li:last-child a:hover,nav ul li:last-child a:focus,nav ul li:last-child a:active{color:black}.banner{max-width:100%;overflow:hidden}.banner img{width:100%;height:auto;display:block}hr{width:80%;height:1px;background-color:#959595;border:none;margin-top:5px;margin-bottom:20px}@media screen and (max-width:768px){body{width:min(800px,calc(100% - 24px));margin:0 auto 24px;padding:0}h1{font-size:24px}h2{font-size:20px}.header{position:sticky;top:0;z-index:100;flex-direction:column;align-items:center;gap:14px;margin:0 0 28px;padding:12px 0 14px;background-color:#fafafa;border-bottom:0;box-shadow:none}.logo-container{margin-left:0;transform:none}.logo-image{margin:0;transform:translateY(-2px)}nav ul{margin-top:2px;margin-left:0}.circle-wrapper{display:flex;width:100%;overflow-x:auto;overflow-y:hidden;transform:none !important;transition:none;padding:10px 44px 20px;scroll-snap-type:x mandatory;scroll-padding:0 44px;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,transparent 0,#000 42px,#000 calc(100% - 42px),transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 42px,#000 calc(100% - 42px),transparent 100%)}.circle-wrapper::-webkit-scrollbar{display:none}.circle{flex:0 0 auto;scroll-snap-align:center;margin-top:0;margin-bottom:0}}body::before{content:"";position:fixed;inset:0;z-index:40;background:rgba(0,0,0,0.82);opacity:0;pointer-events:none;transition:opacity 2200ms ease}body.pu-theater-active::before{opacity:1}.pu-video-banner{position:relative;min-height:clamp(270px,calc(98.125px + 55.859375vw),563px)}@media (max-width:720px){.pu-video-banner{min-height:clamp(270px,calc(94.59375px + 55.859375vw),563px)}}.pu-video-trigger{position:relative;display:block;width:100%;aspect-ratio:512 / 286;overflow:hidden;padding:0;border:0;background:transparent;cursor:pointer}.pu-video-trigger picture{display:block;width:100%;aspect-ratio:512 / 286;background:#000}.pu-video-trigger picture img{width:100%;height:100%;object-fit:cover}.pu-video-trigger::after{content:"";display:block;padding-top:55.859375%}.pu-video-trigger img{position:absolute;inset:0;z-index:1;width:100%;height:100%;display:block;margin:0 auto;border-radius:0;object-fit:cover}.pu-video-trigger:focus-visible{outline:3px solid #b31313;outline-offset:4px}.pu-video-play-indicator{position:absolute;z-index:2;top:50%;left:50%;width:86px;height:86px;border:0;border-radius:50%;background:rgba(0,0,0,0.62);box-shadow:0 12px 34px rgba(0,0,0,0.36);transform:translate(-50%,-50%);animation:pu-video-play-pulse 2.4s ease-in-out infinite;transition:transform 180ms ease,background-color 180ms ease,box-shadow 180ms ease}.pu-video-trigger:hover .pu-video-play-indicator,.pu-video-trigger:focus-visible .pu-video-play-indicator{background:rgba(0,0,0,0.38);box-shadow:0 16px 42px rgba(0,0,0,0.42);animation-play-state:paused;transform:translate(-50%,-50%) scale(1.14)}.pu-video-play-indicator::before{content:"";position:absolute;top:50%;left:52%;width:0;height:0;border-top:14px solid transparent;border-bottom:14px solid transparent;border-left:21px solid #fff;transform:translate(-42%,-50%)}@keyframes pu-video-play-pulse{0%,100%{transform:translate(-50%,-50%) scale(1);box-shadow:0 12px 34px rgba(0,0,0,0.36)}50%{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 18px 48px rgba(0,0,0,0.46)}}.pu-video-banner::before{content:"";display:block;height:58px;background:#000}@media (max-width:720px){.pu-video-banner::before{height:54px}}.pu-video-banner::after{content:"";display:block;height:58px;background:#000}.pu-video-banner.pu-video-inline-player::after{display:none}@media (max-width:720px){.pu-video-banner::after{height:54px}}body.pu-theater-active .header,body.pu-theater-settle .header{z-index:30}body.pu-theater-active .pu-video-banner,body.pu-theater-settle .pu-video-banner{z-index:50}@media screen and (max-width:480px){.logo-image{height:22px;width:22px;box-shadow:none;margin:0}}.pu-video-banner+main article>h1{margin-top:clamp(32px,4.5vw,56px)}
+        @font-face {
+            font-family: 'Aboreto';
+            src: url('../../fonts/Aboreto-Regular.ttf') format('truetype');
+            font-display: swap
+        }
+
+        @font-face {
+            font-family: 'Merriweather';
+            src: url('../../fonts/Merriweather-Italic.ttf') format('truetype');
+            font-style: italic;
+            font-display: swap
+        }
+
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box
+        }
+
+        html {
+            background-color: #fafafa;
+            -webkit-text-size-adjust: 100%
+        }
+
+        body,
+        h1,
+        h2,
+        h3,
+        p,
+        a,
+        img {
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            font-family: 'Times New Roman', serif;
+            line-height: 1.6;
+            max-width: 800px;
+            width: min(800px, calc(100% - 32px));
+            margin: clamp(24px, 4vw, 40px) auto;
+            padding: 0;
+            background-color: #fafafa;
+            overflow-x: hidden
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #333;
+            margin-bottom: 20px;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1)
+        }
+
+        h1 {
+            font-size: clamp(28px, 4vw, 36px);
+            line-height: 1.2
+        }
+
+        h2 {
+            font-size: clamp(22px, 3vw, 28px)
+        }
+
+        h3 {
+            font-size: clamp(19px, 2.4vw, 23px)
+        }
+
+        p {
+            font-size: clamp(18px, 2vw, 21px);
+            color: #505050;
+            margin-bottom: 20px
+        }
+
+        article {
+            overflow-wrap: break-word
+        }
+
+        article li {
+            font-size: clamp(17px, 1.9vw, 20px);
+            line-height: 1.6
+        }
+
+        article>:not(h1):not(hr):not(.circle-container) {
+            content-visibility: auto;
+            contain-intrinsic-size: auto 120px
+        }
+
+        article>:nth-child(-n+8) {
+            content-visibility: visible;
+            contain-intrinsic-size: auto 0px
+        }
+
+        a {
+            color: #1a0dab;
+            text-decoration: none
+        }
+
+        article p a,
+        article li a {
+            color: #0645ad;
+            text-decoration: underline !important;
+            text-decoration-thickness: 1px;
+            text-underline-offset: 3px
+        }
+
+        a,
+        a:focus,
+        a:active {
+            -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+            outline: none
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px 28px;
+            flex-wrap: wrap;
+            margin-bottom: 40px
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            margin-left: 0;
+            min-width: 0;
+            transform: translateY(-2px)
+        }
+
+        .logo-text {
+            font-family: 'Aboreto', serif;
+            font-size: clamp(22px, 2.2vw, 28px);
+            line-height: 1.2;
+            color: #000;
+            margin: 0 10px 0 0;
+            text-shadow: none
+        }
+
+        .logo-image {
+            height: 26px;
+            width: 26px;
+            box-shadow: none;
+            margin: 0;
+            transform: translateY(-2px)
+        }
+
+        .logo-container a,
+        .logo-container a:link,
+        .logo-container a:visited,
+        .logo-container a:hover,
+        .logo-container a:focus,
+        .logo-container a:active {
+            display: inline-flex;
+            align-items: center;
+            min-width: 28px;
+            min-height: 28px;
+            color: inherit;
+            text-decoration: none;
+            outline: none;
+            background-color: transparent;
+            -webkit-tap-highlight-color: transparent
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px 0;
+            padding-left: 0;
+            margin-top: 15px;
+            margin-left: 0;
+            margin-right: 0
+        }
+
+        nav ul li {
+            margin-left: 0;
+            position: relative
+        }
+
+        nav ul li:not(:last-child)::after {
+            content: "|";
+            margin: 0 25px
+        }
+
+        nav ul li a {
+            font-family: 'Merriweather', serif;
+            font-style: italic;
+            text-decoration: none;
+            color: red;
+            position: relative;
+            outline: none;
+            background-color: transparent;
+            -webkit-tap-highlight-color: transparent
+        }
+
+        nav ul li a:link,
+        nav ul li a:visited,
+        nav ul li a:hover,
+        nav ul li a:focus,
+        nav ul li a:active {
+            color: red;
+            outline: none;
+            background-color: transparent;
+            -webkit-tap-highlight-color: transparent
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 2px;
+            bottom: -2px;
+            left: 0;
+            background-color: black;
+            visibility: hidden;
+            transform: scaleX(0);
+            transition: all 0.3s ease-in-out
+        }
+
+        nav ul li a:hover::after {
+            visibility: visible;
+            transform: scaleX(1)
+        }
+
+        nav ul li a.active::after {
+            visibility: visible;
+            transform: scaleX(1)
+        }
+
+        nav ul li:first-child a {
+            color: black
+        }
+
+        nav ul li:first-child a:visited,
+        nav ul li:first-child a:hover,
+        nav ul li:first-child a:focus,
+        nav ul li:first-child a:active {
+            color: black
+        }
+
+        nav ul li:last-child a {
+            color: black
+        }
+
+        nav ul li:last-child a:visited,
+        nav ul li:last-child a:hover,
+        nav ul li:last-child a:focus,
+        nav ul li:last-child a:active {
+            color: black
+        }
+
+        .banner {
+            max-width: 100%;
+            overflow: hidden
+        }
+
+        .banner img {
+            width: 100%;
+            height: auto;
+            display: block
+        }
+
+        hr {
+            width: 80%;
+            height: 1px;
+            background-color: #959595;
+            border: none;
+            margin-top: 5px;
+            margin-bottom: 20px
+        }
+
+        @media screen and (max-width:768px) {
+            body {
+                width: min(800px, calc(100% - 24px));
+                margin: 0 auto 24px;
+                padding: 0
+            }
+
+            h1 {
+                font-size: 24px
+            }
+
+            h2 {
+                font-size: 20px
+            }
+
+            .header {
+                position: sticky;
+                top: 0;
+                z-index: 100;
+                flex-direction: column;
+                align-items: center;
+                gap: 14px;
+                margin: 0 0 28px;
+                padding: 12px 0 14px;
+                background-color: #fafafa;
+                border-bottom: 0;
+                box-shadow: none
+            }
+
+            .logo-container {
+                margin-left: 0;
+                transform: none
+            }
+
+            .logo-image {
+                margin: 0;
+                transform: translateY(-2px)
+            }
+
+            nav ul {
+                margin-top: 2px;
+                margin-left: 0
+            }
+
+            .circle-wrapper {
+                display: flex;
+                width: 100%;
+                overflow-x: auto;
+                overflow-y: hidden;
+                transform: none !important;
+                transition: none;
+                padding: 10px 44px 20px;
+                scroll-snap-type: x mandatory;
+                scroll-padding: 0 44px;
+                overscroll-behavior-x: contain;
+                -webkit-overflow-scrolling: touch;
+                touch-action: pan-x pan-y;
+                scrollbar-width: none;
+                -webkit-mask-image: linear-gradient(to right, transparent 0, #000 42px, #000 calc(100% - 42px), transparent 100%);
+                mask-image: linear-gradient(to right, transparent 0, #000 42px, #000 calc(100% - 42px), transparent 100%)
+            }
+
+            .circle-wrapper::-webkit-scrollbar {
+                display: none
+            }
+
+            .circle {
+                flex: 0 0 auto;
+                scroll-snap-align: center;
+                margin-top: 0;
+                margin-bottom: 0
+            }
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            z-index: 40;
+            background: rgba(0, 0, 0, 0.82);
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 2200ms ease
+        }
+
+        body.pu-theater-active::before {
+            opacity: 1
+        }
+
+        .pu-video-banner {
+            position: relative;
+            min-height: clamp(270px, calc(98.125px + 55.859375vw), 563px)
+        }
+
+        @media (max-width:720px) {
+            .pu-video-banner {
+                min-height: clamp(270px, calc(94.59375px + 55.859375vw), 563px)
+            }
+        }
+
+        .pu-video-trigger {
+            position: relative;
+            display: block;
+            width: 100%;
+            aspect-ratio: 512 / 286;
+            overflow: hidden;
+            padding: 0;
+            border: 0;
+            background: transparent;
+            cursor: pointer
+        }
+
+        .pu-video-trigger picture {
+            display: block;
+            width: 100%;
+            aspect-ratio: 512 / 286;
+            background: #000
+        }
+
+        .pu-video-trigger picture img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover
+        }
+
+        .pu-video-trigger::after {
+            content: "";
+            display: block;
+            padding-top: 55.859375%
+        }
+
+        .pu-video-trigger img {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            display: block;
+            margin: 0 auto;
+            border-radius: 0;
+            object-fit: cover
+        }
+
+        .pu-video-trigger:focus-visible {
+            outline: 3px solid #b31313;
+            outline-offset: 4px
+        }
+
+        .pu-video-play-indicator {
+            position: absolute;
+            z-index: 2;
+            top: 50%;
+            left: 50%;
+            width: 86px;
+            height: 86px;
+            border: 0;
+            border-radius: 50%;
+            background: rgba(0, 0, 0, 0.62);
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.36);
+            transform: translate(-50%, -50%);
+            animation: pu-video-play-pulse 2.4s ease-in-out infinite;
+            transition: transform 180ms ease, background-color 180ms ease, box-shadow 180ms ease
+        }
+
+        .pu-video-trigger:hover .pu-video-play-indicator,
+        .pu-video-trigger:focus-visible .pu-video-play-indicator {
+            background: rgba(0, 0, 0, 0.38);
+            box-shadow: 0 16px 42px rgba(0, 0, 0, 0.42);
+            animation-play-state: paused;
+            transform: translate(-50%, -50%) scale(1.14)
+        }
+
+        .pu-video-play-indicator::before {
+            content: "";
+            position: absolute;
+            top: 50%;
+            left: 52%;
+            width: 0;
+            height: 0;
+            border-top: 14px solid transparent;
+            border-bottom: 14px solid transparent;
+            border-left: 21px solid #fff;
+            transform: translate(-42%, -50%)
+        }
+
+        @keyframes pu-video-play-pulse {
+
+            0%,
+            100% {
+                transform: translate(-50%, -50%) scale(1);
+                box-shadow: 0 12px 34px rgba(0, 0, 0, 0.36)
+            }
+
+            50% {
+                transform: translate(-50%, -50%) scale(1.08);
+                box-shadow: 0 18px 48px rgba(0, 0, 0, 0.46)
+            }
+        }
+
+        .pu-video-banner::before {
+            content: "";
+            display: block;
+            height: 58px;
+            background: #000
+        }
+
+        @media (max-width:720px) {
+            .pu-video-banner::before {
+                height: 54px
+            }
+        }
+
+        .pu-video-banner::after {
+            content: "";
+            display: block;
+            height: 58px;
+            background: #000
+        }
+
+        .pu-video-banner.pu-video-inline-player::after {
+            display: none
+        }
+
+        @media (max-width:720px) {
+            .pu-video-banner::after {
+                height: 54px
+            }
+        }
+
+        body.pu-theater-active .header,
+        body.pu-theater-settle .header {
+            z-index: 30
+        }
+
+        body.pu-theater-active .pu-video-banner,
+        body.pu-theater-settle .pu-video-banner {
+            z-index: 50
+        }
+
+        @media screen and (max-width:480px) {
+            .logo-image {
+                height: 22px;
+                width: 22px;
+                box-shadow: none;
+                margin: 0
+            }
+        }
+
+        .pu-video-banner+main article>h1 {
+            margin-top: clamp(32px, 4.5vw, 56px)
+        }
     </style>
     <link rel="preload" href="article-style.min.css?v=47" as="style" onload="this.onload=null;this.rel='stylesheet'">
     <link href="video/predictiveuniverse/player.min.css?v=58" rel="stylesheet" data-pu-player-css="true">
@@ -23,11 +545,101 @@
         <link href="video/predictiveuniverse/movie-visuals.css?v=7" rel="stylesheet" />
     </noscript>
     <style id="mobile-slide-deck-only">
-        @media (max-width:640px){#slideDeckLightbox.slideshow-lightbox{align-items:stretch;justify-content:stretch;width:100vw;height:100vh;height:100dvh;padding:0;touch-action:pan-y;overscroll-behavior:contain}#slideDeckLightbox .slide-deck-stage{width:100vw;height:100vh;height:100dvh;max-height:none;padding:calc(42px + env(safe-area-inset-top,0px)) 0 calc(104px + env(safe-area-inset-bottom,0px));box-sizing:border-box;justify-content:center;gap:0;touch-action:pan-y}#slideDeckLightbox .slide-deck-lightbox-title{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:56px;right:56px;z-index:1001;font-size:14px;pointer-events:none}#slideDeckLightbox .slide-deck-image{width:100vw;max-width:100vw;max-height:calc(100vh - 164px);max-height:calc(100dvh - 164px - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px));object-fit:contain;touch-action:pan-y;user-select:none;-webkit-user-drag:none}#slideDeckLightbox .slide-deck-close{top:calc(8px + env(safe-area-inset-top,0px));right:calc(8px + env(safe-area-inset-right,0px));width:44px;height:44px;font-size:24px}#slideDeckLightbox .slide-deck-nav{top:auto;bottom:calc(18px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;background:rgba(0,0,0,0.58);font-size:26px;line-height:1;transform:none}#slideDeckLightbox .slide-deck-prev{left:calc(50% - 104px)}#slideDeckLightbox .slide-deck-next{right:calc(50% - 104px)}#slideDeckLightbox .slide-deck-counter{position:fixed;left:50%;bottom:calc(27px + env(safe-area-inset-bottom,0px));z-index:1001;transform:translateX(-50%)}}
+        @media (max-width:640px) {
+            #slideDeckLightbox.slideshow-lightbox {
+                align-items: stretch;
+                justify-content: stretch;
+                width: 100vw;
+                height: 100vh;
+                height: 100dvh;
+                padding: 0;
+                touch-action: pan-y;
+                overscroll-behavior: contain
+            }
+
+            #slideDeckLightbox .slide-deck-stage {
+                width: 100vw;
+                height: 100vh;
+                height: 100dvh;
+                max-height: none;
+                padding: calc(42px + env(safe-area-inset-top, 0px)) 0 calc(104px + env(safe-area-inset-bottom, 0px));
+                box-sizing: border-box;
+                justify-content: center;
+                gap: 0;
+                touch-action: pan-y
+            }
+
+            #slideDeckLightbox .slide-deck-lightbox-title {
+                position: fixed;
+                top: calc(12px + env(safe-area-inset-top, 0px));
+                left: 56px;
+                right: 56px;
+                z-index: 1001;
+                font-size: 14px;
+                pointer-events: none
+            }
+
+            #slideDeckLightbox .slide-deck-image {
+                width: 100vw;
+                max-width: 100vw;
+                max-height: calc(100vh - 164px);
+                max-height: calc(100dvh - 164px - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+                object-fit: contain;
+                touch-action: pan-y;
+                user-select: none;
+                -webkit-user-drag: none
+            }
+
+            #slideDeckLightbox .slide-deck-close {
+                top: calc(8px + env(safe-area-inset-top, 0px));
+                right: calc(8px + env(safe-area-inset-right, 0px));
+                width: 44px;
+                height: 44px;
+                font-size: 24px
+            }
+
+            #slideDeckLightbox .slide-deck-nav {
+                top: auto;
+                bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+                width: 44px;
+                height: 44px;
+                border-radius: 50%;
+                background: rgba(0, 0, 0, 0.58);
+                font-size: 26px;
+                line-height: 1;
+                transform: none
+            }
+
+            #slideDeckLightbox .slide-deck-prev {
+                left: calc(50% - 104px)
+            }
+
+            #slideDeckLightbox .slide-deck-next {
+                right: calc(50% - 104px)
+            }
+
+            #slideDeckLightbox .slide-deck-counter {
+                position: fixed;
+                left: 50%;
+                bottom: calc(27px + env(safe-area-inset-bottom, 0px));
+                z-index: 1001;
+                transform: translateX(-50%)
+            }
+        }
     </style>
     <style id="pu-sm-mobile-style">
-        @media (max-width:640px){.pu-sm{--pu-sm-aspect:4/3;--pu-sm-min-height:clamp(300px,88vw,400px)}}
-        @media (max-width:380px){.pu-sm{--pu-sm-min-height:clamp(310px,94vw,370px)}}
+        @media (max-width:640px) {
+            .pu-sm {
+                --pu-sm-aspect: 4/3;
+                --pu-sm-min-height: clamp(300px, 88vw, 400px)
+            }
+        }
+
+        @media (max-width:380px) {
+            .pu-sm {
+                --pu-sm-min-height: clamp(310px, 94vw, 370px)
+            }
+        }
     </style>
 
     <link rel="icon" type="image/png" href="../../images/favicon.png">
@@ -64,8 +676,7 @@
                     sizes="calc(100vw - 24px)">
                 <source type="image/jpeg" srcset="images/pu_banner-800.jpg 800w" sizes="800px">
                 <img src="images/pu_banner-512.jpg" alt="Banner Image" width="512" height="286" decoding="async"
-                    fetchpriority="high"
-                    data-full-src="images/pu_banner.jpeg"
+                    fetchpriority="high" data-full-src="images/pu_banner.jpeg"
                     data-desktop-fullscreen-src="images/pu_banner.jpeg">
             </picture>
             <span class="pu-video-play-indicator" aria-hidden="true"></span>
@@ -74,7 +685,20 @@
     <main>
         <article>
             <h1>The Predictive Universe: A Conceptual Exploration</h1>
-            <hr>
+            <aside aria-label="Publication history"
+                style="margin:0 0 1.5rem;padding:1rem 1.25rem;border:2px solid #333;background:#fff;">
+
+
+                <p>Project first published on <time datetime="2025-05-11">May 11, 2025</time>.</p>
+
+                <p><em>The Predictive Universe</em> (PU) is an ongoing research project by Cinematic Strawberry.  May 11, 2025 marks the project&rsquo;s <a
+                        href="https://github.com/cstrawberry/predictive-universe/blob/0ce9fd12a14451d11629797c291a9e8d0e15f886/docs/paper/00_abstract.md">first publication on GitHub</a>, not the
+                    publication date of this version of the article.</p>
+
+                 
+                <p><a href="https://cstrawberry.github.io/predictive-universe/">Full current paper and visualizations on
+                        GitHub pages</a></p>
+            </aside>
             <h2>Abstract</h2>
             <p>The Predictive Universe (PU) is a framework for asking whether quantum behavior, spacetime, gravity,
                 and the rest of physical structure can arise from finite systems that predict, check, and update
@@ -96,7 +720,8 @@
             <p>The paper keeps a ledger. Every result is labeled as proved from the framework's definitions, proved
                 under named extra assumptions, awaiting a fixed certificate before comparison with data, or open to
                 experiment, and the paper states that its mathematical constructions yield conditional results and that
-                its quantitative physical conclusions require the stated identification and realization conditions. This article follows the same labels, and it treats the paper as the source of
+                its quantitative physical conclusions require the stated identification and realization conditions. This
+                article follows the same labels, and it treats the paper as the source of
                 every claim it makes.</p>
             <h2>The Predictive Universe in Plain Terms</h2>
             <p>Start with the one thing you cannot doubt: something is going on in your awareness right now. Descartes
@@ -115,19 +740,24 @@
                 with certainty: once the prediction is in front of you, you can act against it. A forecaster that
                 must forecast a world containing its own forecast cannot get everything right, and the paper proves a
                 precise version of this. The second is cost. Erasing a record to make room for a new one takes energy
-                whenever the record holds something the system could not have predicted, so updating has a price. The third is capacity. A finite channel carries finitely many distinctions,
+                whenever the record holds something the system could not have predicted, so updating has a price. The
+                third is capacity. A finite channel carries finitely many distinctions,
                 so a unit cannot keep track of everything.</p>
             <p>From these limits the paper works toward physics in steps, and it is careful about what each step
-                rests on. Self-reference leaves a residue of uncertainty in every finite forecaster; the paper does not claim that this residue makes any single event random, and on stated assumptions it recovers the standard quantum rule for probabilities.
+                rests on. Self-reference leaves a residue of uncertainty in every finite forecaster; the paper does not
+                claim that this residue makes any single event random, and on stated assumptions it recovers the
+                standard quantum rule for probabilities.
                 The order of forecast, check, and update gives time a direction, once a separate thermodynamic
                 condition is met. The limited number of distinct messages that can cross a boundary, which grows with
                 the boundary's area the way the throughput of a doorway grows with its width and not with the size of
                 the room behind it, gives horizon entropy, and on a stated thermodynamic branch Einstein's equation
                 follows from it. A short list of integers recurs through the construction, and the paper derives a
-                candidate value of the fine-structure constant from them that lands within a part per million of the measured value. The remaining gap is stated to the digit.</p>
+                candidate value of the fine-structure constant from them that lands within a part per million of the
+                measured value. The remaining gap is stated to the digit.</p>
             <p>The paper keeps a ledger. Each result carries one of a few labels: proved from the framework's
                 definitions; proved only under extra assumptions that are named; a number awaiting a fixed check
-                before it may be compared with experiment; or an open experiment. Every claim below carries its label.</p>
+                before it may be compared with experiment; or an open experiment. Every claim below carries its label.
+            </p>
             <p>What the framework offers is a single thread: awareness forecasting under limits, and the stable
                 shapes that forecasting must take. Physical law, on this reading, is the least costly form that
                 prediction can keep when it is shared, checked, and paid for.</p>
@@ -164,7 +794,11 @@
                 test a possibility. To question is to anticipate an answer. To perceive is to organize what
                 arrives into what was expected to cause it. To reason is to predict what follows from what.
                 Awareness, at the moment it knows anything, is already forecasting, checking, and revising.</p>
-            <p>The <a href="cogito.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Cogito</a> certifies awareness. The predictive loop is the framework's operational
+            <p>The <a href="cogito.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Cogito</a> certifies awareness. The
+                predictive loop is the framework's operational
                 characterization of that awareness, and the paper proves it canonical on a declared class: every
                 finite system that verifies its own activity, and carries expectations, verifications, and updates,
                 has a predictive normal form unique up to isomorphism (Appendix P, Theorem P.6.1c.3). On that class
@@ -176,7 +810,11 @@
                 outcome, and revises.</p>
 
             <h3>1.2 Predictionism</h3>
-            <p><a href="predictionism.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Predictionism</a> is the interpretive proposal that takes prediction as the
+            <p><a href="predictionism.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Predictionism</a> is the interpretive
+                proposal that takes prediction as the
                 primitive activity of awareness (Appendix P.3.4). Its bookkeeping starts with two marks. The
                 occurrence of awareness is verified with Cogito-grade certainty and marked <em>1</em>; whatever is
                 not verified with that certainty is marked <em>0</em>. The paper keeps this a convention about
@@ -201,7 +839,11 @@
             <p>The hard problem of consciousness, in Chalmers's (1995) form, is the problem of explaining how
                 subjective experience arises from matter that is defined as non-experiential. It is sharpest for
                 views that begin with such matter. The framework begins elsewhere, with awareness already present,
-                and it adopts the consciousness-first, <a href="idealism.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">idealist</a> reading (Appendix P.2.2): consciousness is the foundation, and matter is modeled as stable, lawful,
+                and it adopts the consciousness-first, <a href="idealism.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">idealist</a> reading (Appendix P.2.2):
+                consciousness is the foundation, and matter is modeled as stable, lawful,
                 shareable structure within experience. Materialism carries matter without a felt side and a bridge
                 from such matter to felt states. Dualism carries two substances and an interaction law. The
                 consciousness-first reading carries awareness and the requirement that its structure be lawful and
@@ -233,7 +875,8 @@
                 precomparison certificate, residual interval, or numerical audit before they may be compared with
                 experiment. Conditional mathematical programs give a constructive route while leaving a full proof
                 as a completion task. Model-layer and experimental results are hypotheses that must survive
-                observation. The paper's own summary is that its branch and certificate ledgers separate internal theorems
+                observation. The paper's own summary is that its branch and certificate ledgers separate internal
+                theorems
                 from empirical identifications and open closures.</p>
 
             <img src="images/predictive_universe4.jpg" alt="Predictive Universe Framework Overview" width="1024"
@@ -244,18 +887,30 @@
             <h3>2.1 The Conditions for Prediction</h3>
             <p>For any system to predict, certain structures must be present, and the paper proves each as a
                 theorem about predictive protocols. Prediction requires an ordered, directional notion of
-                <a href="time.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">time</a>, because it separates a "now" from a strictly later instant (Theorem 4). It
+                <a href="time.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">time</a>, because it separates a "now" from
+                a strictly later instant (Theorem 4). It
                 requires memory, because the prediction record and the realized outcome must be jointly measurable
-                for comparison (Theorem 5). It requires <a href="causality.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">regularity</a> in the world, because a
+                for comparison (Theorem 5). It requires <a href="causality.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">regularity</a> in the world, because a
                 decision that beats the chance baseline must draw on positive mutual information between what is
                 available and what is predicted (Theorem 6). It requires a physical medium carrying its states and
-                transformations, once the framework's instantiation principle is granted (Theorem 7).</p>
+                transformations, once the framework's instantiation principle is granted (Theorem 7).
+            </p>
             <p>These theorems fix operational order: a prediction precedes its verification inside every protocol.
                 Identifying that order with physical time and physical causation takes separate intervention,
                 propagation, and causal-cone hypotheses, which the paper states and keeps apart (Appendix P.9).</p>
 
             <h3>2.2 POP, PCE, and PPI</h3>
-            <p>The first drive is the Prediction <a href="optimization.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Optimization</a> Problem (POP), the framework's
+            <p>The first drive is the Prediction <a href="optimization.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Optimization</a> Problem (POP), the
+                framework's
                 first axiom: a predictive system works to improve the quality of its expectations about relevant
                 future states under limited energy, time, memory, and complexity. The second axiom, Predictive
                 Capacity, says that any success at this requires an internal model that captures and exploits
@@ -263,18 +918,31 @@
             <p>Improvement is valuable only inside a window. The paper registers, for each task and score, a lower
                 endpoint <em>α</em> given by the matched random baseline and an upper endpoint <em>β</em> given by
                 the excitation floor of the response law, and it calls the open interval between them the
-                <a href="becoming.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Space of Becoming</a> (Definition 8). Below <em>α</em> the system does no better than
+                <a href="becoming.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Space of Becoming</a> (Definition 8). Below
+                <em>α</em> the system does no better than
                 chance. At <em>β</em> the response law leaves no room to improve. The third axiom places viable
                 predictive systems strictly between the two (Axiom 3). The endpoints are registered per task, and
-                the paper does not claim a universal interval shared by all tasks.</p>
-            <p>The Principle of <a href="compression.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Compression</a> Efficiency (PCE) is the objective that charges
+                the paper does not claim a universal interval shared by all tasks.
+            </p>
+            <p>The Principle of <a href="compression.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Compression</a> Efficiency (PCE) is the
+                objective that charges
                 every registered cost of acquisition, representation, processing, update, maintenance, and
                 adaptation against registered predictive benefit, and selects the least costly representation that
                 preserves predictive power (Definition 15). It removes labels that make no difference to any
                 response, favors stable patterns, and lets efficient structures persist. Whether a minimizer exists
                 and whether the dynamics reaches one are separate questions the paper treats on their own
                 branches.</p>
-            <p>The Principle of Physical <a href="instantiation.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Instantiation</a> (PPI) is the bridge from operations
+            <p>The Principle of Physical <a href="instantiation.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Instantiation</a> (PPI) is the bridge from
+                operations
                 to physics: a proposed requirement acquires physical content only through a finite protocol
                 realization with declared carriers, units, resource ledgers, and empirical readouts (Appendix P,
                 Definition P.6.2). A distinction that makes no difference to any finite predictive protocol adds no
@@ -282,14 +950,22 @@
                 reality is the finite, testable, cost-bearing structure of predictive distinction.</p>
 
             <h3>2.3 Distinction, Information, Knowledge, and Meaning</h3>
-            <p>The framework treats <a href="distinction.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">distinction</a> as prior to information. A distinction
+            <p>The framework treats <a href="distinction.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">distinction</a> as prior to information. A
+                distinction
                 separates one possible state from another. Prediction gives it temporal direction, verification
                 gives it consequence, and update gives it memory. Information is defined relationally: a
                 physically instantiated, substrate-independent pattern is information for a system when that
                 system can process it so as to improve its predictive quality (Definition 1). Knowledge is the
                 realized capacity, embodied in a system's structure and dynamics, for effective prediction
                 (Definition 2).</p>
-            <p><a href="meaning.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Meaning</a> enters through the benefit side of the cost ledger. The paper's term is
+            <p><a href="meaning.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Meaning</a> enters through the benefit side
+                of the cost ledger. The paper's term is
                 meaning potential: the registered improvement in predictive quality that a pattern makes available,
                 which PCE weighs against the cost of carrying the pattern (Definition 15). A pattern matters to a
                 system when using it changes what the system can anticipate, avoid, pursue, or preserve. This is
@@ -305,7 +981,10 @@
                 (Theorem 2):</p>
             <p style="text-align: center;"><em>C<sub>P</sub>(v) = ⟨Ĉ<sub>v</sub>⟩<sub>x*</sub></em></p>
             <p>The cost of self-reference is the framework's first deep limit. When a predictor tries to include
-                itself in what it predicts, it meets the <a href="self-referential.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Self-Referential Paradox of
+                itself in what it predicts, it meets the <a href="self-referential.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Self-Referential Paradox of
                     Accurate Prediction</a> (SPAP). The paper's statement is a diagonal theorem: within any
                 diagonal-closed class of predictors, no deterministic predictor perfectly predicts the nominated
                 component of every system in the class, because a system built to update against the predictor's
@@ -313,7 +992,11 @@
                 does not say that no system is ever predictable; it says that no universal self-predictor exists on
                 the class. The argument is a cousin of Gödel's (1931) incompleteness and Turing's (1936) halting
                 construction, carried into prediction.</p>
-            <p>SPAP is paired with <a href="reflexive.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Reflexive Undecidability</a> (RUD): no total, uniform procedure
+            <p>SPAP is paired with <a href="reflexive.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Reflexive Undecidability</a> (RUD): no
+                total, uniform procedure
                 decides the termination property for every coded self-referential system in the constructible
                 class, and the obstruction persists however the resource bound is enlarged (Theorem 12). SPAP
                 limits exact self-prediction; RUD limits total self-decision. Together they define Logical
@@ -336,7 +1019,8 @@
                 (Theorem 31). The physical cost equals ln 2 only for an unbiased record with no usable side
                 information and no overhead, the case Landauer (1961) analyzed, and a positive uniform floor needs
                 an independent ensemble bound. Structural log-cardinality, ensemble entropy, and bath heat stay
-                three different quantities.</p>
+                three different quantities.
+            </p>
 
             <h3>2.5 Minimal Predictive Units</h3>
             <p>The paper nominates a network of interacting Minimal Predictive Units as the framework's physical
@@ -457,14 +1141,19 @@
                     = ln 2, &nbsp; a = 2, &nbsp; b = 6, &nbsp; M = 24, &nbsp; k = 12, &nbsp; D = 4</em></p>
             <p>The paper reads this ledger as a conjunction of branch conclusions, each with its own hypotheses,
                 and not as a chain of implications from SPAP (Section 14.6.5). The pieces are these. The
-                <a href="horizon.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Horizon Constant</a> <em>K<sub>0</sub> = 3</em> is the least log-capacity of
+                <a href="horizon.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Horizon Constant</a> <em>K<sub>0</sub> =
+                    3</em> is the least log-capacity of
                 visited contexts for the stated SPAP encoding, on a realization class that satisfies the paper's
                 conditions (O1) through (O3) and (FC) (Theorem 15); it is not an absolute floor for every
                 predictor. Three bits give <em>N<sub>vis</sub><sup>min</sup> = 2<sup>K<sub>0</sub></sup> = 8</em>
                 visited states. Distinguishing eight states in a complex Hilbert space needs dimension at least
                 eight (Theorem 23), and the minimal PCE comparator saturates the bound, <em>d<sub>0</sub> = 8</em>
                 (Appendix Z, Theorem Z.2). The structural record size <em>ε<sub>0</sub> = ln 2</em> is a separate
-                log-cardinality ledger and carries no entropy cost of its own.</p>
+                log-cardinality ledger and carries no entropy cost of its own.
+            </p>
             <p>On the no-surplus branch, the least-support active kernel has dimension <em>a = 2</em>, leaving an
                 inactive complement of dimension <em>b = 6</em> (Theorem Z.1). The interface between the active
                 kernel and its complement carries <em>M = 2ab = 24</em> quantum Fisher information modes, each with
@@ -484,7 +1173,11 @@
             <h2>3. Quantum Reality from Predictive Logic</h2>
 
             <h3>3.1 Probability, Born Weights, and Actualization</h3>
-            <p><a href="quantum.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Quantum</a> behavior appears when finite predictive systems must represent
+            <p><a href="quantum.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Quantum</a> behavior appears when finite
+                predictive systems must represent
                 possibilities before an update. Superposition is the operational state of unresolved predictive
                 alternatives. Measurement is the Evolve event that actualizes one outcome relative to a
                 perspective. Whether that event is random is a branch question: the paper represents Evolve by a
@@ -539,11 +1232,16 @@
                 outcome.</p>
 
             <h3>3.4 Prediction Relativity</h3>
-            <p><a href="predictionrelativity.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Prediction Relativity</a> carries the logic of relativity into the cost
+            <p><a href="predictionrelativity.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Prediction Relativity</a> carries the logic
+                of relativity into the cost
                 of self-knowledge. In ordinary relativity the speed of light is the invariant limit on motion and
                 signaling. In the framework, a task-relative quantitative boundary plays a structurally similar
                 role: approaching the SPAP boundary requires divergent verification and update resources
-                (Section 2.4), and the paper records the similarity as a structural analogy and derives no second causal barrier from it (Appendix N, Remark 3).</p>
+                (Section 2.4), and the paper records the similarity as a structural analogy and derives no second causal
+                barrier from it (Appendix N, Remark 3).</p>
             <p>The central relation is</p>
             <p style="text-align: center;"><em>c<sub>γ</sub> = c<sub>ε</sub><sup>sat</sup> = c</em></p>
             <p>where <em>c<sub>γ</sub></em> names the invariant motion limit and
@@ -555,7 +1253,8 @@
                 explicit disjointness, response, activation, and export branches (Theorem N.UCT). What the
                 framework proves about causal speed is an operational upper bound (Theorem 46); an attained
                 frontier, Lorentzian signature, and local Lorentz kinematics are separate inputs from the continuum
-                branch (Corollary 46a; Appendix O).</p>
+                branch (Corollary 46a; Appendix O).
+            </p>
             <p>This gives the framework its reading of time and relativity. Time is the order required for
                 prediction, the arrow of time belongs to the certified entropy-production branch, and the motion
                 limit and the self-knowledge limit are read on one cost ledger wherever that ledger's conditions
@@ -590,7 +1289,11 @@
                 continuum and gravity branches.</p>
 
             <h3>4.2 Gravity as Horizon Thermodynamics</h3>
-            <p><a href="gravity.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Gravity</a> appears when the finite information capacity of MPU interactions is applied
+            <p><a href="gravity.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Gravity</a> appears when the finite
+                information capacity of MPU interactions is applied
                 to causal horizons. Each horizon is crossed by a finite number of effective channels of bounded
                 capacity, so the distinguishable information associated with a region is bounded by its boundary
                 area. Geometric regularity and a density certificate give that upper bound. Equality, the
@@ -601,7 +1304,8 @@
                 <em>δQ = T δS</em> to local Rindler horizons, with the heat flux given by the MPU stress-energy
                 tensor and the entropy change fixed by the area law (Theorems 48a.0 and 48a). Requiring the relation
                 for all local null horizons yields Einstein's equation as an equation of state, in the form
-                Jacobson (1995) first obtained from the same thermodynamic input:</p>
+                Jacobson (1995) first obtained from the same thermodynamic input:
+            </p>
             <p style="text-align: center;"><em>R<sub>μν</sub> − ½ R g<sub>μν</sub> + Λ g<sub>μν</sub> = (8πG /
                     c<sup>4</sup>) T<sub>μν</sub><sup>(MPU)</sup></em></p>
             <p>(Theorem 50, Equation 76). The paper lists what this implication needs on one compatible cover: the
@@ -610,14 +1314,19 @@
                 and states that it holds no accepted joint certificate for it (Section 14.6.5).</p>
             <p>The coupling is fixed by horizon information density:</p>
             <p style="text-align: center;"><em>G<sub>op</sub> = c<sup>3</sup> / (4ℏ Σ<sub>I</sub>)</em>, &nbsp;
-                <em>Σ<sub>I</sub> = σ<sub>link</sub> C<sub>max</sub></em></p>
+                <em>Σ<sub>I</sub> = σ<sub>link</sub> C<sub>max</sub></em>
+            </p>
             <p>where <em>C<sub>max</sub></em> is the channel capacity and <em>σ<sub>link</sub></em> the link
                 density (Appendix E, Equation E.9). Lower effective information density gives a stronger
                 gravitational response. Identifying <em>G<sub>op</sub></em> with the measured gravitational constant
                 is a separate physical calibration.</p>
 
             <h3>4.3 Black Holes and Retained Information</h3>
-            <p><a href="blackhole.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Black holes</a> are the limiting case of horizon-channel capacity: the event horizon
+            <p><a href="blackhole.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Black holes</a> are the limiting case of
+                horizon-channel capacity: the event horizon
                 saturates the finite information-transfer structure, and its entropy follows from the number of
                 effective channels crossing the boundary. On the accepted injective retained-horizon update,
                 distinct retained response classes are never merged, so information is retained at the global
@@ -637,13 +1346,20 @@
             <p>The framework goes further on the finite-response block-frame branch. The minimal backbone gives
                 <em>d<sub>0</sub> = 8</em> and active rank <em>a = 2</em>, leaving an inactive sector
                 <em>b = 6</em>. With positive marginal capacity and the separate premise that the retained algebra uses
-                all of the available capacity, PCE forces the inactive sector to split as</p>
+                all of the available capacity, PCE forces the inactive sector to split as
+            </p>
             <p style="text-align: center;"><em>6 = 3 + 2 + 1</em></p>
             <p>and the determinant-compatible gauge algebra of that split is <em>su(3) ⊕ su(2) ⊕ u(1)</em>, the
-                gauge algebra of the Standard Model (Theorem G.8.4b; Corollary G.8.4c). The result is theorem-level on that branch. It holds inside the block-frame and interface family and does not classify the compact connected subgroups of U(6). Quantitative thresholds, masses, running, and flavor are separate certificate-dependent sectors.</p>
+                gauge algebra of the Standard Model (Theorem G.8.4b; Corollary G.8.4c). The result is theorem-level on
+                that branch. It holds inside the block-frame and interface family and does not classify the compact
+                connected subgroups of U(6). Quantitative thresholds, masses, running, and flavor are separate
+                certificate-dependent sectors.</p>
 
             <h3>4.5 Constants and the Fine-Structure Core</h3>
-            <p>The same backbone feeds the derivation of the Thomson-limit <a href="constant.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">fine-structure</a> core.
+            <p>The same backbone feeds the derivation of the Thomson-limit <a href="constant.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">fine-structure</a> core.
                 The twenty-four interface modes saturate the ln 8 capacity of the minimal carrier, which fixes the
                 bare rate coordinate (Theorem Z.7):</p>
             <p style="text-align: center;"><em>u* = d<sub>0</sub><sup>1/M</sup> − 1 = 8<sup>1/24</sup> − 1 =
@@ -694,7 +1410,10 @@
                 self-model.</p>
             <p>On the branch that carries a shared-context certificate, a declared integration measure, the
                 synchronization hypotheses of Theorem O.2, a registered context trajectory, and an independent
-                temporal-orientation certificate, the paper interprets unity of <a href="consciousness.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">consciousness</a>
+                temporal-orientation certificate, the paper interprets unity of <a href="consciousness.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">consciousness</a>
                 as integrated predictive control (Appendix P, Thesis P.2.6.1). It offers this as a testable
                 interpretation of unified experience. PCE can compare certified implementations of binding, and
                 which integration measure is the right one gets settled by testing candidates against cases rather
@@ -704,7 +1423,11 @@
                 persists while continuously updating.</p>
 
             <h3>5.2 The Consciousness Complexity Hypothesis</h3>
-            <p>The <a href="cc.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">Consciousness Complexity</a> (CC) hypothesis concerns high-complexity MPU aggregates.
+            <p>The <a href="cc.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">Consciousness Complexity</a> (CC)
+                hypothesis concerns high-complexity MPU aggregates.
                 If reachable lower-potential context states exist that deviate from the Born weights, and if their
                 deviations admit a linear representation, then a stable complex aggregate can bias the
                 probabilities of Evolve outcomes within strict limits (Theorem 34; Hypothesis 3). The framework's
@@ -764,7 +1487,9 @@
                 logically inevitable.</p>
             <p>This is why the framework gives weight to structures such as the 24-mode backbone, the
                 predictive-recovery gate <em>k = 12</em>, Golay and Leech geometry, and finite-response extremal
-                configurations. The paper treats such mathematical universals as physically instantiated PCE-optimal solutions, that is, as operational features of prediction, and labels that treatment an operational instantiation proposal (Theorem Z.13). Their physical
+                configurations. The paper treats such mathematical universals as physically instantiated PCE-optimal
+                solutions, that is, as operational features of prediction, and labels that treatment an operational
+                instantiation proposal (Theorem Z.13). Their physical
                 relevance stays branch-labeled.</p>
 
             <!-- =========================== 24-Mode Backbone =========================== -->
@@ -827,7 +1552,11 @@
                 or intervention map for specified internal variables, and the paper notes that these are distinct:
                 exact prediction of a variable does not imply the power to set it (Definition P.5.1). Think of a
                 video game whose engine can be paused, replayed, and overwritten from outside. An
-                <a href="authenticity.html" style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;" onmouseover="this.style.borderBottomColor='black';" onmouseout="this.style.borderBottomColor='transparent';">authentic</a> simulation has two independently certified boundaries (Definition
+                <a href="authenticity.html"
+                    style="text-decoration: none; border-bottom: 1px solid transparent; transition: border-bottom 0.3s;"
+                    onmouseover="this.style.borderBottomColor='black';"
+                    onmouseout="this.style.borderBottomColor='transparent';">authentic</a> simulation has two
+                independently certified boundaries (Definition
                 P.5.2). Its epistemic boundary is a class-relative SPAP nonprediction certificate: no external
                 procedure in the declared class predicts it uniformly. Its control boundary is a causal no-write
                 certificate, such as a process tensor, showing that the nominated external operations leave every
@@ -835,8 +1564,13 @@
                 non-intervention channel (Definition P.5.3), and any irreversible reset the external observer
                 performs is charged to that observer's own thermodynamic ledger (Theorem P.5.1). A read-only map
                 alone proves neither boundary for every external agent, and the paper does not infer novelty from
-                either boundary; both are certified per class.</p>
-            <p>The sharper question is whether any external access could bypass SPAP, PCE, finite capacity, and thermodynamic cost. For an authentic world the two certificates answer it, and neither class is thereby made operationally equivalent to base reality. This is why the framework counts the simulation model as a strong one: it models observation, law, prediction, and consciousness in one information-theoretic frame.</p>
+                either boundary; both are certified per class.
+            </p>
+            <p>The sharper question is whether any external access could bypass SPAP, PCE, finite capacity, and
+                thermodynamic cost. For an authentic world the two certificates answer it, and neither class is thereby
+                made operationally equivalent to base reality. This is why the framework counts the simulation model as
+                a strong one: it models observation, law, prediction, and consciousness in one information-theoretic
+                frame.</p>
 
             <h3>6.5 Classic Philosophical Problems</h3>
             <p>This framework keeps a status-resolved map of classical problems. Each is assigned a predictive role, a
@@ -862,7 +1596,8 @@
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Induction</td>
                         <td style="border: 1px solid #ddd; padding: 8px;">The learnable predictive class is
-                            restricted to systems with persistent discoverable regularities. This is a prerequisite for that class and proves nothing about whether every world has global laws.</td>
+                            restricted to systems with persistent discoverable regularities. This is a prerequisite for
+                            that class and proves nothing about whether every world has global laws.</td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Framework-level class restriction</td>
                     </tr>
                     <tr>
@@ -989,7 +1724,11 @@
                 loading="lazy">
             <p class="caption">Universe 00110000</p>
             <h3>7.2 Theory of Everything</h3>
-            <p>The theory-of-everything problem asks whether one coherent framework can connect quantum mechanics, spacetime, gravity, forces, constants, matter, cosmology, and observers. The framework's answer is the branch-resolved derivation graph of Section 6.6, with prediction as the common operational substrate. On regular constrained PCE branches, the coefficients of active physical constraints are their shadow prices after the
+            <p>The theory-of-everything problem asks whether one coherent framework can connect quantum mechanics,
+                spacetime, gravity, forces, constants, matter, cosmology, and observers. The framework's answer is the
+                branch-resolved derivation graph of Section 6.6, with prediction as the common operational substrate. On
+                regular constrained PCE branches, the coefficients of active physical constraints are their shadow
+                prices after the
                 branch normalization (Theorem X.8c), which is the sense in which constants become compressed
                 boundary coordinates of one backbone.</p>
             <p>Unifying gravity with quantum mechanics is handled through finite horizon channels. The quantum side
@@ -997,7 +1736,8 @@
                 side is carried by horizon entropy, the local Unruh temperature, and the Clausius relation, so
                 Einstein's equation appears as a thermodynamic equation of state on the local causal-horizon branch
                 (Theorem 50). The paper recovers Lorentzian geometry and Einstein's equation as a thermodynamic
-                finite-response closure without postulating a microscopic graviton sector. Metric response and its fluctuations remain thermodynamic finite-response structure.</p>
+                finite-response closure without postulating a microscopic graviton sector. Metric response and its
+                fluctuations remain thermodynamic finite-response structure.</p>
             <p>The problem of time asks why time has a direction and how temporal order arises. The framework
                 assigns order to the predictive cycle: prediction, verification, update (Definition 4). A
                 predictive-cycle rate is a model clock only after a cycle-time calibration, and a direction for
@@ -1023,7 +1763,8 @@
                             response cells, so <em>24 ≤ K(D)</em>. <em>K(3) = 12</em> excludes lower dimensions,
                             the 24-cell proves feasibility in four, and surplus-dimension cost selects
                             <em>D = 4</em>. The Lorentzian 3+1 reading needs the separate promotion package, and
-                            the paper records no direct observable for the carrier dimension before it.</td>
+                            the paper records no direct observable for the carrier dimension before it.
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Theorem-level on the tangent-shell
                             branch; promotion separate</td>
                     </tr>
@@ -1109,7 +1850,8 @@
                         <td style="border: 1px solid #ddd; padding: 8px;">The minimal backbone gives
                             <em>d<sub>0</sub> = 8</em>, active rank <em>a = 2</em>, inactive sector
                             <em>b = 6</em>, and the split <em>6 = 3 + 2 + 1</em>, whose determinant-compatible
-                            algebra is su(3) ⊕ su(2) ⊕ u(1) (Theorem G.8.4b, Corollary G.8.4c).</td>
+                            algebra is su(3) ⊕ su(2) ⊕ u(1) (Theorem G.8.4b, Corollary G.8.4c).
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Theorem-level on the block-frame
                             positive-marginal capacity branch</td>
                     </tr>
@@ -1119,7 +1861,9 @@
                             strong forces are aspects of one larger simple symmetry.</td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Grand unified theories based on simple
                             gauge groups are excluded by the capacity bound on that branch (Corollary G.8.4c.1).
-                            Unification in the framework is structural: one backbone feeds the branches, and shared integers across branches serve as cross-checks and supply no physical maps. Coupling thresholds and
+                            Unification in the framework is structural: one backbone feeds the branches, and shared
+                            integers across branches serve as cross-checks and supply no physical maps. Coupling
+                            thresholds and
                             running remain spectral-gate tasks.</td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Branch corollary; conditional
                             multi-branch ledger</td>
@@ -1134,7 +1878,8 @@
                             the paper exhibits admissible models for every count of three or more (Proposition
                             R.3.5.1b). The D<sub>4</sub>, E<sub>8</sub>, Leech, and
                             <em>M = 24 = 8 × 3</em> structures form a compatible scaffold and do not select the
-                            count.</td>
+                            count.
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Conditional least-family selector within
                             the declared class</td>
                     </tr>
@@ -1167,7 +1912,8 @@
                             <em>z<sub>CP</sub> = e<sup>iθ̄</sup></em>. Given a σ-equivariant CP parameter map, a
                             gauge-topology bridge, a σ-invariant vacuum, a certified vacuum-selection functional,
                             and an absolute determinant-line certificate for the full quark mass matrices,
-                            <em>z<sub>CP</sub> = 1</em> and <em>θ̄ = 0</em> (Theorem K.6.9).</td>
+                            <em>z<sub>CP</sub> = 1</em> and <em>θ̄ = 0</em> (Theorem K.6.9).
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Conditional implication; bridge records
                             open</td>
                     </tr>
@@ -1233,7 +1979,9 @@
                     ℝ<sup>2</sup><sub>weak</sub></em></p>
             <p>three generation slots, each carrying a weak doublet (Theorem T.30). Left-handed quark and lepton
                 doublets are response-active under SU(2)<sub>L</sub>, while right-handed fields are weak singlets
-                that still carry hypercharge and Yukawa structure. Chirality enters as a branch feature of the finite-response reconstruction. The number six belongs to the weak-left realization record, and code rate alone does not produce it.</p>
+                that still carry hypercharge and Yukawa structure. Chirality enters as a branch feature of the
+                finite-response reconstruction. The number six belongs to the weak-left realization record, and code
+                rate alone does not produce it.</p>
             <p>Flavor mixing. With three generations present, the quark mass bases need not coincide with the weak
                 basis. The mismatch between the left-handed diagonalization maps of the up and down sectors is the
                 CKM matrix, <em>V<sub>CKM</sub> = U<sub>uL</sub><sup>†</sup> U<sub>dL</sub></em>, whose
@@ -1256,7 +2004,8 @@
                 only if the independent area evaluation of Theorem T.54b returns it. Finite generation-subspace
                 averaging multiplies the visibility by sinc(1/√3) ≈ 0.9454 and leaves the phase unchanged (Theorem
                 T.55); the quoted value <em>δ ≈ 66.7°</em> results from a separately preregistered nonlinear
-                phase-response map (Theorem T.56).</p>
+                phase-response map (Theorem T.56).
+            </p>
             <p>Combining the modeled entries with unitarity gives the model matrix (Equation T.22.8.1):</p>
             <table style="width: 100%; border-collapse: collapse; font-size: 18px; margin: 20px 0;">
                 <thead>
@@ -1293,7 +2042,8 @@
                 standard errors. The CKM phase and the strong-CP angle are separate: the phase is a relative flavor
                 holonomy generated by transport around a loop in the generation sector, while the strong-CP angle
                 belongs to the determinant-line branch, so a nonzero CKM phase is compatible with
-                <em>θ̄ = 0</em> under that branch's assumptions.</p>
+                <em>θ̄ = 0</em> under that branch's assumptions.
+            </p>
             <p>Status. The spinor statement is a compatibility theorem on the emergent Lorentzian branch. The
                 chirality statement is branch-level on the weak-left projection and row-pair records. The CKM
                 kernels are model diagnostics: the paper states that a kernel is not by itself a CKM element, and
@@ -1338,7 +2088,9 @@
                             complexity hierarchy (Appendix U). Theorem U.13b proves four zero modes of the sampled
                             Hessian; the index 142, the action 284, the Fredholm weight, and the physical constant
                             are successive certificate outputs, all currently uncertified. The reference value
-                            <em>Λ L<sub>P</sub><sup>2</sup> = (2.88 ± 0.03) × 10<sup>−122</sup></em> is a five-mode convention, and the derived interval awaits those certificates.</td>
+                            <em>Λ L<sub>P</sub><sup>2</sup> = (2.88 ± 0.03) × 10<sup>−122</sup></em> is a five-mode
+                            convention, and the derived interval awaits those certificates.
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Certificate-pending</td>
                     </tr>
                     <tr>
@@ -1349,7 +2101,8 @@
                             tied to horizon information density, with the galactic scale
                             <em>g<sub>0</sub> = c<sup>2</sup>√Λ/8</em> within the accepted normalization and a
                             separate cluster kernel. A matched discriminator compares the scaled-gravity fit with
-                            dark-matter halo fits on equal terms.</td>
+                            dark-matter halo fits on equal terms.
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">Model-level; kernels are inputs</td>
                     </tr>
                     <tr>
@@ -1376,17 +2129,20 @@
                     </tr>
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Inflation</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">A brief early phase of rapid expansion is the standard account of the primordial
+                        <td style="border: 1px solid #ddd; padding: 8px;">A brief early phase of rapid expansion is the
+                            standard account of the primordial
                             fluctuations; their tilt <em>n<sub>s</sub></em> and tensor-to-scalar ratio <em>r</em>
                             constrain its form.</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">On the inflationary branch the two lie on one curve: at leading order <em>n<sub>s</sub> = 1 −
-                            2/N<sub>e</sub></em> and <em>r = 12/N<sub>e</sub><sup>2</sup></em>, so <em>r = 3(1 −
-                            n<sub>s</sub>)<sup>2</sup></em>, for <em>N<sub>e</sub></em> e-folds between 50 and 60.
+                        <td style="border: 1px solid #ddd; padding: 8px;">On the inflationary branch the two lie on one
+                            curve: at leading order <em>n<sub>s</sub> = 1 −
+                                2/N<sub>e</sub></em> and <em>r = 12/N<sub>e</sub><sup>2</sup></em>, so <em>r = 3(1 −
+                                n<sub>s</sub>)<sup>2</sup></em>, for <em>N<sub>e</sub></em> e-folds between 50 and 60.
                             At <em>N<sub>e</sub> = 59.4</em> this gives <em>n<sub>s</sub> ≈ 0.9663</em> and <em>r ≈
-                            0.0034</em>, against a measured <em>n<sub>s</sub> = 0.9649 ± 0.0042</em> and an upper
+                                0.0034</em>, against a measured <em>n<sub>s</sub> = 0.9649 ± 0.0042</em> and an upper
                             limit <em>r</em> &lt; 0.036, and the leading amplitude 2.08 × 10<sup>−9</sup> sits
                             near the measured (2.10 ± 0.03) × 10<sup>−9</sup>.</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">Branch-level prediction; certified intervals pending</td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">Branch-level prediction; certified intervals
+                            pending</td>
                     </tr>
                 </tbody>
             </table>
@@ -1409,7 +2165,12 @@
             <h2>8. Falsifiability and Status Discipline</h2>
 
             <h3>8.1 Status Discipline</h3>
-            <p>The framework distinguishes the status of its claims. SPAP, RUD, the binary verification cut, and the Boolean operations on it are theorems of the framework. The discrete backbone, dimensional selection, and the Standard Model gauge algebra are theorem-level on named branches. The Einstein equation of state, the confinement criterion, and the flavor kernels are conditional bridges. Dark-sector modeling, cosmological-constant numerics, flavor thresholds, baryon asymmetry, CC experiments, and residual-complete comparisons wait on certificates or empirical gates.</p>
+            <p>The framework distinguishes the status of its claims. SPAP, RUD, the binary verification cut, and the
+                Boolean operations on it are theorems of the framework. The discrete backbone, dimensional selection,
+                and the Standard Model gauge algebra are theorem-level on named branches. The Einstein equation of
+                state, the confinement criterion, and the flavor kernels are conditional bridges. Dark-sector modeling,
+                cosmological-constant numerics, flavor thresholds, baryon asymmetry, CC experiments, and
+                residual-complete comparisons wait on certificates or empirical gates.</p>
             <p>Every numerical row records how it was derived and how it has fared against data (Definition 13.0f).
                 Its derivation class is one of four. A structurally fixed derivation has its value forced on its
                 branch by a theorem or accepted certificate, with no input fitted to the target. A
@@ -1457,11 +2218,13 @@
                     </tr>
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Hierarchy package</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">Four candidates registered together: the fine-structure core, the cosmological constant on the
+                        <td style="border: 1px solid #ddd; padding: 8px;">Four candidates registered together: the
+                            fine-structure core, the cosmological constant on the
                             four-mode vacuum route, the scalaron mass of the primordial branch, and an electroweak
                             scale of <em>e</em><sup>−77/2</sup> Planck masses, about 232 GeV against the measured
                             246 GeV</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">Any designated comparison outside its registered window, an absolute discrepancy of 5 ×
+                        <td style="border: 1px solid #ddd; padding: 8px;">Any designated comparison outside its
+                            registered window, an absolute discrepancy of 5 ×
                             10<sup>−4</sup> for the inverse fine-structure constant and a factor of three for the
                             other three, rejects the package and withdraws that version.</td>
                     </tr>
@@ -1509,12 +2272,16 @@
                     </tr>
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Primordial spectrum</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">Scalar tilt and tensor ratio lie on one curve, <em>r = 3(1 − n<sub>s</sub>)<sup>2</sup></em>,
+                        <td style="border: 1px solid #ddd; padding: 8px;">Scalar tilt and tensor ratio lie on one curve,
+                            <em>r = 3(1 − n<sub>s</sub>)<sup>2</sup></em>,
                             over the registered range of e-folds; certified remainder bounds widen the curve into an
-                            acceptance band</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">A joint confidence region for <em>n<sub>s</sub></em> and <em>r</em> that misses the band
+                            acceptance band
+                        </td>
+                        <td style="border: 1px solid #ddd; padding: 8px;">A joint confidence region for
+                            <em>n<sub>s</sub></em> and <em>r</em> that misses the band
                             excludes the branch. An upper limit on <em>r</em> alone decides only once it falls below
-                            the smallest tensor ratio the branch allows.</td>
+                            the smallest tensor ratio the branch allows.
+                        </td>
                     </tr>
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Consciousness Complexity</td>
@@ -1530,18 +2297,21 @@
                         <td style="border: 1px solid #ddd; padding: 8px;">The predictive-recovery branch fixes
                             <em>k = 12</em>, and on a substrate with a certified response coupling to the retained
                             Golay structure a Golay-derived implementation shows a preregistered performance
-                            response</td>
+                            response
+                        </td>
                         <td style="border: 1px solid #ddd; padding: 8px;">No advantage over equal-parameter
                             alternative codes in controlled comparison, and absence of the octad incidence
                             signature the branch predicts.</td>
                     </tr>
                     <tr>
                         <td style="border: 1px solid #ddd; padding: 8px;">Finite-response support</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">An eight-level quantum system prepared in two registered states shows thresholded
+                        <td style="border: 1px solid #ddd; padding: 8px;">An eight-level quantum system prepared in two
+                            registered states shows thresholded
                             interface-generator counts of 26 and 42, and under a registered exchange-and-drain
                             channel it relaxes onto two active levels with count 24, ending in a step from 26 to 24
                             when the stated rate ordering holds</td>
-                        <td style="border: 1px solid #ddd; padding: 8px;">Resolved counts at the registered thresholds and times that differ from these values, given
+                        <td style="border: 1px solid #ddd; padding: 8px;">Resolved counts at the registered thresholds
+                            and times that differ from these values, given
                             the independently characterized channel and its error bounds.</td>
                     </tr>
                 </tbody>
@@ -1550,8 +2320,9 @@
                 <h3 class="slide-deck-title" id="puSlideDeckTitle">Slide Deck</h3>
                 <figure class="slide-deck-preview">
                     <button type="button" class="slide-deck-trigger">
-                        <img src="images/slideshow/pu/PU_slide_01-800.jpg?v=5" alt="Predictive Universe slide deck cover"
-                            width="800" height="450" decoding="async" loading="lazy"
+                        <img src="images/slideshow/pu/PU_slide_01-800.jpg?v=5"
+                            alt="Predictive Universe slide deck cover" width="800" height="450" decoding="async"
+                            loading="lazy"
                             srcset="images/slideshow/pu/PU_slide_01-480.jpg?v=5 480w, images/slideshow/pu/PU_slide_01-800.jpg?v=5 800w"
                             sizes="(max-width: 832px) calc(100vw - 24px), 800px">
                         <span class="image-expand-indicator" aria-hidden="true">&#8599;</span>
@@ -1564,11 +2335,15 @@
                 and limited resources. It begins from awareness, distinction, and prediction, then follows the
                 consequences of finite self-reference under thermodynamic cost and compression efficiency. Its
                 mathematical models reconstruct parts of quantum theory, spacetime, gravity, and several numerical
-                patterns, and the framework organizes established results, proposed physical links, and open experiments into one research program in which physics, life, mathematics, and consciousness are read as branches of one predictive order.</p>
+                patterns, and the framework organizes established results, proposed physical links, and open experiments
+                into one research program in which physics, life, mathematics, and consciousness are read as branches of
+                one predictive order.</p>
             <p>Its philosophical significance is that minimal awareness is present at the foundation as the
-                operational capacity to predict, verify, and update. The hard problem does not arise, since it is generated by a
+                operational capacity to predict, verify, and update. The hard problem does not arise, since it is
+                generated by a
                 non-experiential foundation and this framework has none. What has to be derived is the structure,
-                stability, and shareability of experience, which is ordinary scientific work. The question of why anything exists is meaningful and meets two proved limits on any
+                stability, and shareability of experience, which is ordinary scientific work. The question of why
+                anything exists is meaningful and meets two proved limits on any
                 internal completion, without a proof that the totality had to exist.</p>
             <p>Its mathematical significance is that stable physical structure is treated as finite, cost-bearing
                 instantiation of predictive invariants. The 24-mode backbone, the Golay and Leech geometry, and the
@@ -1586,41 +2361,78 @@
                 conditions. Whether the theory singles out the realized physical universe has a precise test: two models
                 of the full theory that keep the same response structure but reach different least-cost solutions would
                 show that it does not. The larger proposal is a status-resolved account of how a world of law, matter,
-                life, and meaning can exist as the stable expression of predictive awareness.</p>
+                life, and meaning can exist as the stable expression of predictive awareness.
+            </p>
 
             <h3>References</h3>
             <ul style="font-size: 18px;">
-                <li>Bekenstein, Jacob D. "Black Holes and Entropy." <em>Physical Review D</em> 7, no. 8, 1973, 2333–2346.</li>
-                <li>Borcherds, Richard E. "Monstrous Moonshine and Monstrous Lie Superalgebras." <em>Inventiones Mathematicae</em> 109, no. 1, 1992, 405–444.</li>
-                <li>Bostrom, Nick. "Are We Living in a Computer Simulation?" <em>The Philosophical Quarterly</em> 53, no. 211, 2003, 243–255.</li>
-                <li>Braunstein, Samuel L., and Carlton M. Caves. "Statistical Distance and the Geometry of Quantum States." <em>Physical Review Letters</em> 72, no. 22, 1994, 3439–3443.</li>
-                <li>Busch, Paul. "Quantum States and Generalized Observables: A Simple Proof of Gleason's Theorem." <em>Physical Review Letters</em> 91, no. 12, 2003, 120403.</li>
-                <li>Cabibbo, Nicola. "Unitary Symmetry and Leptonic Decays." <em>Physical Review Letters</em> 10, no. 12, 1963, 531–533.</li>
-                <li>Chalmers, David J. "Facing Up to the Problem of Consciousness." <em>Journal of Consciousness Studies</em> 2, no. 3, 1995, 200–219.</li>
-                <li>Conway, J. H., and S. P. Norton. "Monstrous Moonshine." <em>Bulletin of the London Mathematical Society</em> 11, no. 3, 1979, 308–339.</li>
-                <li>Conway, J. H., and N. J. A. Sloane. <em>Sphere Packings, Lattices and Groups</em>. 3rd ed., Springer, 1999.</li>
+                <li>Bekenstein, Jacob D. "Black Holes and Entropy." <em>Physical Review D</em> 7, no. 8, 1973,
+                    2333–2346.</li>
+                <li>Borcherds, Richard E. "Monstrous Moonshine and Monstrous Lie Superalgebras." <em>Inventiones
+                        Mathematicae</em> 109, no. 1, 1992, 405–444.</li>
+                <li>Bostrom, Nick. "Are We Living in a Computer Simulation?" <em>The Philosophical Quarterly</em> 53,
+                    no. 211, 2003, 243–255.</li>
+                <li>Braunstein, Samuel L., and Carlton M. Caves. "Statistical Distance and the Geometry of Quantum
+                    States." <em>Physical Review Letters</em> 72, no. 22, 1994, 3439–3443.</li>
+                <li>Busch, Paul. "Quantum States and Generalized Observables: A Simple Proof of Gleason's Theorem."
+                    <em>Physical Review Letters</em> 91, no. 12, 2003, 120403.
+                </li>
+                <li>Cabibbo, Nicola. "Unitary Symmetry and Leptonic Decays." <em>Physical Review Letters</em> 10, no.
+                    12, 1963, 531–533.</li>
+                <li>Chalmers, David J. "Facing Up to the Problem of Consciousness." <em>Journal of Consciousness
+                        Studies</em> 2, no. 3, 1995, 200–219.</li>
+                <li>Conway, J. H., and S. P. Norton. "Monstrous Moonshine." <em>Bulletin of the London Mathematical
+                        Society</em> 11, no. 3, 1979, 308–339.</li>
+                <li>Conway, J. H., and N. J. A. Sloane. <em>Sphere Packings, Lattices and Groups</em>. 3rd ed.,
+                    Springer, 1999.</li>
                 <li>Coxeter, H. S. M. <em>Regular Polytopes</em>. 3rd ed., Dover, 1973.</li>
-                <li>Descartes, René. <em>Meditations on First Philosophy</em>. Translated by John Cottingham, Cambridge University Press, 1996. Originally published 1641.</li>
-                <li>Frauchiger, Daniela, and Renato Renner. "Quantum Theory Cannot Consistently Describe the Use of Itself." <em>Nature Communications</em> 9, 2018, 3711.</li>
-                <li>Frenkel, Igor, James Lepowsky, and Arne Meurman. <em>Vertex Operator Algebras and the Monster</em>. Academic Press, 1988.</li>
-                <li>Gleason, Andrew M. "Measures on the Closed Subspaces of a Hilbert Space." <em>Journal of Mathematics and Mechanics</em> 6, no. 4, 1957, 885–893.</li>
-                <li>Gödel, Kurt. "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I." <em>Monatshefte für Mathematik und Physik</em> 38, no. 1, 1931, 173–198.</li>
-                <li>Hawking, S. W. "Particle Creation by Black Holes." <em>Communications in Mathematical Physics</em> 43, no. 3, 1975, 199–220.</li>
-                <li>Jacobson, Ted. "Thermodynamics of Spacetime: The Einstein Equation of State." <em>Physical Review Letters</em> 75, no. 7, 1995, 1260–1263.</li>
-                <li>Jaffe, Arthur, and Edward Witten. "Quantum Yang–Mills Theory." In <em>The Millennium Prize Problems</em>, edited by James Carlson, Arthur Jaffe, and Andrew Wiles, American Mathematical Society and Clay Mathematics Institute, 2006, 129–152.</li>
+                <li>Descartes, René. <em>Meditations on First Philosophy</em>. Translated by John Cottingham, Cambridge
+                    University Press, 1996. Originally published 1641.</li>
+                <li>Frauchiger, Daniela, and Renato Renner. "Quantum Theory Cannot Consistently Describe the Use of
+                    Itself." <em>Nature Communications</em> 9, 2018, 3711.</li>
+                <li>Frenkel, Igor, James Lepowsky, and Arne Meurman. <em>Vertex Operator Algebras and the Monster</em>.
+                    Academic Press, 1988.</li>
+                <li>Gleason, Andrew M. "Measures on the Closed Subspaces of a Hilbert Space." <em>Journal of Mathematics
+                        and Mechanics</em> 6, no. 4, 1957, 885–893.</li>
+                <li>Gödel, Kurt. "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I."
+                    <em>Monatshefte für Mathematik und Physik</em> 38, no. 1, 1931, 173–198.
+                </li>
+                <li>Hawking, S. W. "Particle Creation by Black Holes." <em>Communications in Mathematical Physics</em>
+                    43, no. 3, 1975, 199–220.</li>
+                <li>Jacobson, Ted. "Thermodynamics of Spacetime: The Einstein Equation of State." <em>Physical Review
+                        Letters</em> 75, no. 7, 1995, 1260–1263.</li>
+                <li>Jaffe, Arthur, and Edward Witten. "Quantum Yang–Mills Theory." In <em>The Millennium Prize
+                        Problems</em>, edited by James Carlson, Arthur Jaffe, and Andrew Wiles, American Mathematical
+                    Society and Clay Mathematics Institute, 2006, 129–152.</li>
                 <li>Kleene, Stephen Cole. <em>Introduction to Metamathematics</em>. North-Holland, 1952.</li>
-                <li>Kobayashi, Makoto, and Toshihide Maskawa. "CP-Violation in the Renormalizable Theory of Weak Interaction." <em>Progress of Theoretical Physics</em> 49, no. 2, 1973, 652–657.</li>
-                <li>Landauer, Rolf. "Irreversibility and Heat Generation in the Computing Process." <em>IBM Journal of Research and Development</em> 5, no. 3, 1961, 183–191.</li>
-                <li>MacWilliams, F. J., and N. J. A. Sloane. <em>The Theory of Error-Correcting Codes</em>. North-Holland, 1977.</li>
-                <li>Mohr, Peter J., David B. Newell, Barry N. Taylor, and Eite Tiesinga. "CODATA Recommended Values of the Fundamental Physical Constants: 2022." <em>Reviews of Modern Physics</em> 97, no. 2, 2025, 025002.</li>
-                <li>Musin, Oleg R. "The Kissing Number in Four Dimensions." <em>Annals of Mathematics</em> 168, no. 1, 2008, 1–32.</li>
-                <li>Page, Don N. "Average Entropy of a Subsystem." <em>Physical Review Letters</em> 71, no. 9, 1993, 1291–1294.</li>
-                <li>Particle Data Group, S. Navas et al. "Review of Particle Physics." <em>Physical Review D</em> 110, 2024, 030001.</li>
-                <li>Sakharov, A. D. "Violation of CP Invariance, C Asymmetry, and Baryon Asymmetry of the Universe." <em>JETP Letters</em> 5, 1967, 24–27.</li>
-                <li>Schütte, K., and B. L. van der Waerden. "Das Problem der dreizehn Kugeln." <em>Mathematische Annalen</em> 125, 1953, 325–334.</li>
-                <li>Turing, A. M. "On Computable Numbers, with an Application to the Entscheidungsproblem." <em>Proceedings of the London Mathematical Society</em> s2-42, no. 1, 1936, 230–265.</li>
-                <li>Unruh, W. G. "Notes on Black-Hole Evaporation." <em>Physical Review D</em> 14, no. 4, 1976, 870–892.</li>
-                <li>Wigner, Eugene P. "The Unreasonable Effectiveness of Mathematics in the Natural Sciences." <em>Communications on Pure and Applied Mathematics</em> 13, no. 1, 1960, 1–14.</li>
+                <li>Kobayashi, Makoto, and Toshihide Maskawa. "CP-Violation in the Renormalizable Theory of Weak
+                    Interaction." <em>Progress of Theoretical Physics</em> 49, no. 2, 1973, 652–657.</li>
+                <li>Landauer, Rolf. "Irreversibility and Heat Generation in the Computing Process." <em>IBM Journal of
+                        Research and Development</em> 5, no. 3, 1961, 183–191.</li>
+                <li>MacWilliams, F. J., and N. J. A. Sloane. <em>The Theory of Error-Correcting Codes</em>.
+                    North-Holland, 1977.</li>
+                <li>Mohr, Peter J., David B. Newell, Barry N. Taylor, and Eite Tiesinga. "CODATA Recommended Values of
+                    the Fundamental Physical Constants: 2022." <em>Reviews of Modern Physics</em> 97, no. 2, 2025,
+                    025002.</li>
+                <li>Musin, Oleg R. "The Kissing Number in Four Dimensions." <em>Annals of Mathematics</em> 168, no. 1,
+                    2008, 1–32.</li>
+                <li>Page, Don N. "Average Entropy of a Subsystem." <em>Physical Review Letters</em> 71, no. 9, 1993,
+                    1291–1294.</li>
+                <li>Particle Data Group, S. Navas et al. "Review of Particle Physics." <em>Physical Review D</em> 110,
+                    2024, 030001.</li>
+                <li>Sakharov, A. D. "Violation of CP Invariance, C Asymmetry, and Baryon Asymmetry of the Universe."
+                    <em>JETP Letters</em> 5, 1967, 24–27.
+                </li>
+                <li>Schütte, K., and B. L. van der Waerden. "Das Problem der dreizehn Kugeln." <em>Mathematische
+                        Annalen</em> 125, 1953, 325–334.</li>
+                <li>Turing, A. M. "On Computable Numbers, with an Application to the Entscheidungsproblem."
+                    <em>Proceedings of the London Mathematical Society</em> s2-42, no. 1, 1936, 230–265.
+                </li>
+                <li>Unruh, W. G. "Notes on Black-Hole Evaporation." <em>Physical Review D</em> 14, no. 4, 1976, 870–892.
+                </li>
+                <li>Wigner, Eugene P. "The Unreasonable Effectiveness of Mathematics in the Natural Sciences."
+                    <em>Communications on Pure and Applied Mathematics</em> 13, no. 1, 1960, 1–14.
+                </li>
             </ul>
             <div class="circle-container">
                 <div class="arrow left" onclick="shiftSlide(-1)">&#10094;</div>
@@ -1631,7 +2443,11 @@
             </div>
         </article>
     </main>
-    <div id="footer"><footer class="footer"><p><span class="footer-ai-note">Created through human and AI collaboration.</span></p></footer></div>
+    <div id="footer">
+        <footer class="footer">
+            <p><span class="footer-ai-note">Created through human and AI collaboration.</span></p>
+        </footer>
+    </div>
 
     <div class="slideshow-lightbox" id="slideDeckLightbox" role="dialog" aria-modal="true"
         aria-labelledby="slideDeckLightboxTitle" hidden>
@@ -1670,8 +2486,8 @@
                     <button type="button" class="pu-video-control-button pu-video-subtitles-button" data-pu-captions
                         aria-label="Hide subtitles" aria-pressed="true" title="Subtitles"></button>
 
-                    <button type="button" class="pu-video-control-button" data-pu-fullscreen aria-label="Enter fullscreen"
-                        title="Fullscreen"></button>
+                    <button type="button" class="pu-video-control-button" data-pu-fullscreen
+                        aria-label="Enter fullscreen" title="Fullscreen"></button>
                     <button type="button" class="pu-video-control-button" data-pu-mute aria-label="Mute"
                         title="Mute"></button>
                     <input type="range" class="pu-video-volume" data-pu-volume min="0" max="1" step="0.01" value="0.8"
